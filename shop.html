@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | MOUNIKA HANDLOOMS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="index.html">MOUNIKA HANDLOOMS</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container section">
+  <h1>All Sarees</h1>
+
+  <div class="filters">
+    <input id="search" type="search" placeholder="Search saree names...">
+    <select id="category">
+      <option value="">All categories</option>
+    </select>
+    <input id="max-price" type="number" min="0" placeholder="Max price">
+  </div>
+
+  <div id="shop-grid" class="product-grid"></div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>MOUNIKA HANDLOOMS • WhatsApp-only ordering • No online payment</p>
+  </div>
+</footer>
+
+<script type="module" src="js/products.js"></script>
+</body>
+</html>
