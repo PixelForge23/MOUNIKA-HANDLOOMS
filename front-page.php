@@ -1,20 +1,18 @@
 <?php get_header(); ?>
 
-<!-- Hero Section -->
-<section class="hero-section">
-    <div class="hero-content">
-        <h1>Timeless Sarees for a Modern You</h1>
-        <p>Tradition Woven with Love. Discover authentic handmade sarees for your beautiful moments.</p>
-        <a href="<?php echo esc_url(wc_get_page_permalink('shop')); ?>" class="btn-gold">Explore Collection</a>
-    </div>
+<!-- Hero Section (Using your custom image as a clickable banner) -->
+<section class="hero-section-custom">
+    <a href="<?php echo esc_url(wc_get_page_permalink('shop')); ?>">
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/hero-saree.jpg" alt="Timeless Elegance - Heritage Weaves. Modern Grace." class="full-width-banner">
+    </a>
 </section>
 
-<!-- Features Section -->
+<!-- Features Bar -->
 <section class="features-section">
-    <div class="feature-box">✓ Authentic Handloom</div>
-    <div class="feature-box">✓ Secure Online Payments</div>
-    <div class="feature-box">✓ Fast Shipping</div>
-    <div class="feature-box">✓ Dedicated Support</div>
+    <div class="feature-box">🌍 Worldwide Shipping</div>
+    <div class="feature-box">🏆 Authentic Handlooms</div>
+    <div class="feature-box">🎧 Customer Support</div>
+    <div class="feature-box">🛡️ Secure Payments</div>
 </section>
 
 <!-- Featured Products Section -->
@@ -27,7 +25,7 @@
 <section class="story-section">
     <div class="story-content">
         <h2>More Than Just a Saree</h2>
-        <p>Mounika Handlooms is a celebration of heritage, craftsmanship, and the timeless beauty of Indian handlooms. We bring you authentic sarees, carefully curated for the modern woman.</p>
+        <p>Mounika Handlooms is a celebration of heritage, craftsmanship, and the timeless beauty of Indian handlooms. We bring you authentic sarees, carefully woven with love for the modern woman.</p>
         <a href="/about" class="btn-outline">Read Our Story</a>
     </div>
 </section>
