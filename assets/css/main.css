@@ -1,139 +1,26 @@
-:root {
-    --royal-maroon: #501C2B;
-    --luxury-gold: #D6AC66;
-    --cream: #F8F3EA;
-    --charcoal: #282323;
-}
+/* Add this to assets/css/main.css */
 
-* {
-    box-sizing: border-box;
+/* Custom Hero Banner */
+.hero-section-custom {
+    width: 100%;
+    display: block;
     margin: 0;
     padding: 0;
+    overflow: hidden;
+}
+.hero-section-custom img.full-width-banner {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+.hero-section-custom:hover img.full-width-banner {
+    transform: scale(1.02); /* Slight zoom effect on hover */
 }
 
-body {
-    font-family: 'Georgia', serif; /* Premium traditional font */
-    background-color: var(--cream);
-    color: var(--charcoal);
-    line-height: 1.6;
-}
-
-.container {
-    width: 90%;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-/* Header */
-.site-header {
-    background-color: var(--cream);
-    border-bottom: 1px solid var(--luxury-gold);
-    padding: 15px 0;
-}
-.header-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 90%;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-.custom-logo { max-height: 60px; }
-.main-navigation ul { list-style: none; display: flex; gap: 20px; }
-.main-navigation a { text-decoration: none; color: var(--charcoal); font-weight: bold; text-transform: uppercase; font-size: 14px; }
-.main-navigation a:hover { color: var(--royal-maroon); }
-
-/* Hero Section */
-.hero-section {
-    background: linear-gradient(rgba(80, 28, 43, 0.6), rgba(80, 28, 43, 0.6)), url('../images/hero-saree.jpg') center/cover;
-    height: 80vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    color: #fff;
-    animation: zoomIn 10s infinite alternate;
-}
-@keyframes zoomIn {
-    from { background-size: 100%; }
-    to { background-size: 110%; }
-}
-.hero-content h1 { font-size: 3.5rem; margin-bottom: 20px; font-weight: normal; }
-.hero-content p { font-size: 1.2rem; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto; }
-
-/* Buttons */
-.btn-gold {
-    background-color: var(--luxury-gold);
-    color: var(--charcoal);
-    padding: 15px 30px;
-    text-decoration: none;
-    font-weight: bold;
-    text-transform: uppercase;
-    border-radius: 3px;
-    transition: all 0.3s ease;
-    display: inline-block;
-}
-.btn-gold:hover { background-color: #c49b5a; transform: translateY(-2px); }
-.btn-outline {
-    border: 1px solid var(--royal-maroon);
-    color: var(--royal-maroon);
-    padding: 12px 25px;
-    text-decoration: none;
-    display: inline-block;
-    margin-top: 15px;
-}
-
-/* Features */
-.features-section {
-    display: flex;
-    justify-content: space-around;
-    padding: 40px 0;
-    background-color: #fff;
-    border-bottom: 1px solid #eee;
-    text-align: center;
-    font-size: 14px;
-}
-.feature-box { color: var(--royal-maroon); font-weight: bold; }
-
-/* Products */
-.section-title {
-    text-align: center;
-    margin: 60px 0 40px;
-    color: var(--royal-maroon);
-    font-size: 2rem;
-}
-.woocommerce ul.products li.product { background: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); transition: transform 0.3s; }
-.woocommerce ul.products li.product:hover { transform: translateY(-5px); }
-.woocommerce ul.products li.product .button { background-color: var(--royal-maroon); color: #fff; border-radius: 0; }
-
-/* Story Section */
-.story-section {
-    background: url('../images/craft-banner.jpg') center/cover;
-    padding: 100px 20px;
-    text-align: center;
-    margin-top: 60px;
-}
-.story-content {
-    background: rgba(255, 255, 255, 0.9);
-    max-width: 600px;
-    margin: 0 auto;
-    padding: 40px;
-    border: 1px solid var(--luxury-gold);
-}
-.story-content h2 { color: var(--royal-maroon); margin-bottom: 20px; }
-
-/* Footer */
-.site-footer { background-color: var(--royal-maroon); color: #fff; padding-top: 50px; margin-top: 50px; }
-.footer-container { display: flex; justify-content: space-between; width: 90%; max-width: 1200px; margin: 0 auto; flex-wrap: wrap; gap: 30px; }
-.footer-container h3, .footer-container h4 { color: var(--luxury-gold); margin-bottom: 15px; }
-.footer-links a { color: #fff; text-decoration: none; display: block; margin-bottom: 10px; }
-.footer-links a:hover { color: var(--luxury-gold); }
-.footer-bottom { text-align: center; padding: 20px; border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; font-size: 12px; }
-
-/* Mobile Responsive */
-@media (max-width: 768px) {
-    .header-container { flex-direction: column; gap: 15px; }
-    .hero-content h1 { font-size: 2.2rem; }
-    .features-section { flex-direction: column; gap: 15px; }
-    .footer-container { flex-direction: column; text-align: center; }
+/* Header Logo adjustment for your new image */
+.custom-logo {
+    max-height: 80px; /* Adjusts the logo size in the header */
+    width: auto;
 }
