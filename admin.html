@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | MOUNIKA HANDLOOMS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="index.html">MOUNIKA HANDLOOMS</a>
+    <nav>
+      <a href="index.html">Store</a>
+      <button id="logout-btn" class="btn small ghost" type="button">Logout</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container section">
+  <section id="login-box" class="card narrow">
+    <h1>Admin Login</h1>
+    <form id="login-form" class="form">
+      <label>Email
+        <input id="admin-email" type="email" required>
+      </label>
+      <label>Password
+        <input id="admin-password" type="password" required>
+      </label>
+      <button class="btn gold" type="submit">Login</button>
+      <p id="login-message" class="message"></p>
+    </form>
+  </section>
+
+  <section id="dashboard" style="display:none">
+    <h1>Admin Dashboard</h1>
+
+    <div class="admin-grid">
+      <section class="card">
+        <h2 id="product-form-title">Add Saree</h2>
+        <form id="product-form" class="form">
+          <label>Name
+            <input id="p-name" required>
+          </label>
+          <label>Price
+            <input id="p-price" type="number" min="1" required>
+          </label>
+          <label>Category
+            <input id="p-category" placeholder="Cotton / Silk / Handloom">
+          </label>
+          <label>Stock
+            <input id="p-stock" type="number" min="0" value="1">
+          </label>
+          <label>Image URL
+            <input id="p-image" placeholder="https://...">
+          </label>
+          <label>Description
+            <textarea id="p-description" rows="3"></textarea>
+          </label>
+          <div class="inline-actions">
+            <button class="btn gold" type="submit">Save Product</button>
+            <button class="btn ghost" id="cancel-edit" type="button" style="display:none">Cancel Edit</button>
+          </div>
+          <p id="product-message" class="message"></p>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Products</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Image</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Category</th>
+                <th>Stock</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="product-list"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <section class="card" style="margin-top:24px">
+      <h2>Orders</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Customer</th>
+              <th>Items</th>
+              <th>Total</th>
+              <th>Status</th>
+              <th>Order ID</th>
+            </tr>
+          </thead>
+          <tbody id="order-list"></tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>MOUNIKA HANDLOOMS Admin • No payment gateway</p>
+  </div>
+</footer>
+
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>
